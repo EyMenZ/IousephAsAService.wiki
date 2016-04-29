@@ -31,7 +31,7 @@ Pour le parsage du JSON, si vous développez un client Java, vous profiterez d�
 
 ### 3.	Utilisation du l’interface graphique
 L’interface graphique, représentée dans la figure suivante, est intuitive et simple d’utilisation. (Les rectangles de couleur rouge et verte sont présentent à titre indicatif, et ne s’affichent pas lors de l’exécution de l’application).
- 
+ ![Interface graphique](https://github.com/EyMenZ/IousephAsAService/blob/master/Documentation/interface%20with%20numbers.png?raw=true)
 Elle se compose de 4 parties principales. En haut, une partie horizontale pour la recherche et la connexion. À gauche, une liste qui contient les playlists d’un utilisateur connecté. Au milieu, une liste où s’affichera le résultat de la recherche. À droite, le lecteur de musique et le gestionnaire de playlists.
 
 Prise en mains :
@@ -42,7 +42,7 @@ Partie A : se compose de 3 blocs :
 •	Bloc E : contient un champ de recherche où vous pouvez saisir un titre de chanson (complet ou en partie). Ensuite, en appuyant sur le bouton « ENTER » du clavier ou en en cliquant sur le bouton « Search » de l’interface, vous lancez la recherche. Le résultat de la recherche s’affiche sur la partie C.
 
 •	Bloc F : contient un champ texte « Welcome, Guest » et un bouton « connect ». Lorsque vous cliquez sur le bouton, l’interface de la figure 2 s’affiche. Vous pouvez alors saisir vos paramètres de connexion, vous avez le choix de vous connecter ou de vous enregistrer. Si vous saisissez des informations erronées le texte de l’interface change pour une couleur rouge. Une fois les bonnes données entrées, la seconde interface se referme et votre pseudo s’affiche, le texte du bouton devient « disconnect » et les playlists enregistrées sur votre profil s’affichent dans la partie B.
- ![Interface de connexion](https://drive.google.com/drive/u/0/folders/0B98L4oc5SaGeY1hlTE1oT1FycW8)
+ ![Interface de connexion](https://github.com/EyMenZ/IousephAsAService/blob/master/Documentation/login%20interface.png?raw=true)
 
 •	Bloc G : contient trois boutons, un pour chaque service de streaming. Cette fonctionnalité n’est pas encore prise en charge, mais dans une prochaine version, vous pourrez activer/désactiver un service de la recherche.
 Parie B : vous playlists (si vous êtes connecté) sont affichées ici, vous pouvez interagir avec cette liste de deux façons :
